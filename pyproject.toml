@@ -1,0 +1,15 @@
+[project]
+name = "fourier-multitask-learning"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "jupyter",
+    "keras_hub",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "tensorflow"
+]
